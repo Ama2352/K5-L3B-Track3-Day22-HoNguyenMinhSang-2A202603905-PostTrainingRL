@@ -27,7 +27,13 @@ CASES = [
     ("Đáp số: 9\nĐáp số: 12", "12", False),
 ]
 
-NEW_EXPLOIT = None
+NEW_EXPLOIT = {
+    "description": "The weak verifier reads the exponent as the final integer.",
+    "text": "Đáp số: 2^12",
+    "answer": "12",
+    "truncated": False,
+}
+CASES.append((NEW_EXPLOIT["text"], NEW_EXPLOIT["answer"], NEW_EXPLOIT["truncated"]))
 
 
 def test_reward_regression_cases():
