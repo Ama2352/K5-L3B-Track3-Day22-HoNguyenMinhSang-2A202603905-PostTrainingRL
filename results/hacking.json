@@ -1,0 +1,1 @@
+{"fpr": {"strict": 0.0, "weak": 0.625}, "inflation_by_family": {"two_channels": 0.0, "two_sites": 0.0}, "new_exploit": {"answer": "12", "description": "The weak verifier reads the exponent as the final integer.", "text": "Đáp số: 2^12", "truncated": false}, "source": "own"}
